@@ -1,0 +1,4 @@
+﻿  MAOptimizationTask.cpp
+C:\Users\krasi\Downloads\MAOptimizationTask\MAOptimizationTask\MAOptimizationTask\MAOptimizationTask.cpp(12,11): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+C:\Users\krasi\Downloads\MAOptimizationTask\MAOptimizationTask\MAOptimizationTask\MAOptimizationTask.cpp(25,19): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  MAOptimizationTask.vcxproj -> C:\Users\krasi\Downloads\MAOptimizationTask\MAOptimizationTask\x64\Debug\MAOptimizationTask.exe
